@@ -1,0 +1,21 @@
+# Go
+/bin/
+/dist/
+/coverage.out
+*.test
+
+# IDE
+.vscode/
+.idea/
+
+# Env & secrets
+.env
+.env.*
+*.local
+secrets/
+**/*credentials*.json
+**/*secret*.yaml
+
+# Docker/K8s
+docker-compose.override.yml
+.kube/
