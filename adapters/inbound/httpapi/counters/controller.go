@@ -15,6 +15,7 @@ type Controller struct{ UC app.UseCases }
 func New(uc app.UseCases) *Controller { return &Controller{UC: uc} }
 
 func (c *Controller) Routes(r chi.Router) {
+	// We check whether you see this comment
 	r.Post("/{id}/increment", c.increment)
 	r.Get("/{id}", c.get)
 }
